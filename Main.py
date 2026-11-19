@@ -24,3 +24,19 @@ def add_study_session():
         writer.writerow([date, subject, topic, hours])
 
     print("Study session added successfully!")
+
+def view_study_sessions():
+
+    try:
+        with open("study_sessions.csv", "r") as file:
+
+            reader = csv.reader(file)
+
+            print("\nSTUDY SESSIONS")
+            print("-" * 50)
+
+            for row in reader:
+                print(row)
+
+    except FileNotFoundError:
+        print("No study sessions found.")
