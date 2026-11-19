@@ -40,3 +40,30 @@ def view_study_sessions():
 
     except FileNotFoundError:
         print("No study sessions found.")
+
+def add_marks():
+
+    subject = input("Enter subject: ")
+
+    while True:
+        try:
+            marks = float(input("Enter marks obtained: "))
+            max_marks = float(input("Enter maximum marks: "))
+
+            if marks < 0 or max_marks <= 0:
+                print("Enter valid marks.")
+            elif marks > max_marks:
+                print("Marks cannot be greater than maximum marks.")
+            else:
+                break
+
+        except ValueError:
+            print("Please enter numbers only.")
+
+    with open("marks.csv", "a", newline="") as file:
+
+        writer = csv.writer(file)
+
+        writer.writerow([subject, marks, max_marks])
+
+    print("Marks added successfully!")
