@@ -1,6 +1,5 @@
 import csv
 
-# ACTIVITY 6:- OBJECT MODELING
 
 class User:
     def __init__(self, name):
@@ -28,7 +27,7 @@ class TestResult:
     def percentage(self):
         return (self.__marks / self.__max_marks) * 100
 
-# ACTIVITY 3:- PROBLEM DECOMPOSITION
+
 
 def add_study_session(student):
 
@@ -183,7 +182,7 @@ def analyze_performance():
     print("Weakest Subject:", worst_subject)
 
 
-# ACTIVITY 5:- DECISION TREE
+
 
 def recommendations():
 
@@ -213,7 +212,7 @@ def recommendations():
                   ": Good performance - maintain consistency.")
 
 
-# REPORT GENERATION
+
 
 def generate_report():
 
@@ -270,7 +269,7 @@ def generate_report():
     print("Student report generated successfully!")
 
 
-# MAIN MENU
+
 
 def main():
 
